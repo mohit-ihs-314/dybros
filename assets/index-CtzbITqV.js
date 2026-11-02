@@ -227,12 +227,320 @@ Error generating stack: `+e.message+`
             .category-section .category-banner-content .btn { transition: none; }
           }
         `}),(0,x.jsx)(`div`,{className:`category-tabs`,role:`tablist`,"aria-label":`Product categories`,children:[`Mobile Folders`,`Batteries`].map(e=>(0,x.jsx)(`button`,{id:`category-tab-${e===`Mobile Folders`?`folders`:`batteries`}`,className:n===e?`active`:``,role:`tab`,"aria-selected":n===e,"aria-controls":`category-banner`,onClick:()=>r(e),children:e},e))}),(0,x.jsxs)(`div`,{className:`category-banner`,id:`category-banner`,role:`tabpanel`,"aria-labelledby":`category-tab-${n===`Mobile Folders`?`folders`:`batteries`}`,children:[(0,x.jsx)(`div`,{className:`category-banner-image`,children:(0,x.jsx)(`img`,{src:n===`Mobile Folders`?w.components:w.repair,alt:n===`Mobile Folders`?`Mobile replacement components`:`Mobile phone repair components`})}),(0,x.jsxs)(`div`,{className:`category-banner-content`,children:[(0,x.jsx)(`span`,{className:`eyebrow`,children:`DYABROS WHOLESALE`}),(0,x.jsx)(`h2`,{children:n===`Mobile Folders`?`Mobile Folders`:`Mobile Batteries`}),(0,x.jsx)(`p`,{children:n===`Mobile Folders`?`Quality replacement folders for popular smartphone models. Reliable supply for repair professionals and mobile retailers.`:`Replacement batteries for popular smartphone models. Wholesale solutions for repair shops and mobile retailers.`}),(0,x.jsx)(k,{onClick:()=>t(n===`Mobile Folders`?`Folders`:`Batteries`),icon:`arrow`,children:`Enquire Now`})]})]},n)]}),(0,x.jsxs)(`section`,{className:`new-arrivals-section shell section`,id:`new-arrivals`,children:[(0,x.jsx)(`style`,{children:`.new-arrivals-notice { margin: 0 0 18px; color: #777382; font-size: 13px; line-height: 1.6; }`}),(0,x.jsx)(se,{eyebrow:`Just arrived`,title:`Today’s New Arrivals`,copy:`Explore the latest products added to our range.`}),(0,x.jsx)(de,{})]}),(0,x.jsxs)(`section`,{className:`why-section section`,children:[(0,x.jsxs)(`div`,{className:`shell`,children:[(0,x.jsx)(se,{eyebrow:`Why DYABROS`,title:`Wholesale supply built around your business`,copy:`From quality checks to dispatch across India, every part of our service is designed for dealers.`}),(0,x.jsx)(`div`,{className:`why-grid`,children:[[`shield`,`Quality You Can Trust`,`Displays and folders are checked before dispatch to support dependable repairs.`],[`trend`,`Competitive Dealer Pricing`,`Wholesale rates are shared with approved dealers to support your business.`],[`box`,`Product Availability`,`Popular models are stocked to help repair shops and retailers serve customers.`],[`phone`,`Dedicated Business Support`,`Our team helps with product enquiries, order confirmation and dispatch updates.`]].map(e=>(0,x.jsxs)(`article`,{children:[(0,x.jsx)(`span`,{children:(0,x.jsx)(O,{name:e[0],size:25})}),(0,x.jsx)(`h3`,{children:e[1]}),(0,x.jsx)(`p`,{children:e[2]})]},e[1]))})]}),(0,x.jsxs)(`section`,{className:`ordering-section section`,id:`how-it-works`,children:[(0,x.jsx)(`style`,{children:`
-          .ordering-section .ordering-grid { position: relative; }
-          .ordering-section .ordering-grid article { position: relative; z-index: 1; }
-          .ordering-section .ordering-grid article > span { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 700; }
-          .ordering-section .ordering-grid article h3 { margin-top: 16px; }
-          @media (min-width: 768px) { .ordering-section .ordering-grid { gap: 22px; } }
-        `}),(0,x.jsxs)(`div`,{className:`shell`,children:[(0,x.jsx)(se,{eyebrow:`How it works`,title:`Ordering made simple for dealers`}),(0,x.jsx)(`div`,{className:`ordering-grid`,children:[[`01`,`Get your Dealer ID`,`Message us on WhatsApp. Once approved, you receive your personal Dealer ID and password, and an invite to our private dealer WhatsApp community.`],[`02`,`Build your list`,`Log in, choose the displays and folders you need, and download your order as a PDF.`],[`03`,`Place your order`,`Send your order a day before you need it. We confirm it based on stock availability.`],[`04`,`Collect or receive`,`Pick up from our Karol Bagh store, or we dispatch to you anywhere in India.`]].map(([e,t,n])=>(0,x.jsxs)(`article`,{children:[(0,x.jsx)(`span`,{children:e}),(0,x.jsx)(`h3`,{children:t}),(0,x.jsx)(`p`,{children:n})]},e))}),(0,x.jsx)(`div`,{className:`ordering-action`,children:(0,x.jsx)(k,{onClick:()=>ne(`Hi DYABROS, I would like to become a dealer.`),icon:`arrow`,children:`Become a Dealer`})})]})]})]}),(0,x.jsxs)(`section`,{className:`reach-section section`,children:[(0,x.jsx)(`div`,{className:`customer-ticker`,children:(0,x.jsx)(`div`,{children:[...re.customers,...re.customers].map((e,t)=>(0,x.jsxs)(`span`,{children:[(0,x.jsx)(O,{name:`check`,size:14}),` `,e]},`${e}-${t}`))})}),(0,x.jsxs)(`div`,{className:`shell reach-layout`,children:[(0,x.jsxs)(`div`,{children:[(0,x.jsx)(`span`,{className:`eyebrow`,children:`Our growing network`}),(0,x.jsx)(`h2`,{children:`Supplying mobile businesses across India`}),(0,x.jsx)(`p`,{children:`From our base in Karol Bagh to repair counters and distributors nationwide, DYABROS keeps trade moving.`}),(0,x.jsx)(le,{})]}),(0,x.jsx)(`div`,{className:`metric-grid`,children:re.metrics.map(([e,t])=>(0,x.jsxs)(`article`,{children:[(0,x.jsx)(`strong`,{children:e}),(0,x.jsx)(`span`,{children:t})]},t))})]})]}),(0,x.jsxs)(`section`,{className:`testimonials-section section`,id:`testimonials`,children:[(0,x.jsx)(`style`,{children:`
+            .ordering-section {
+              position: relative;
+              overflow: hidden;
+              padding: 96px 0 100px;
+              background: #fff7f3;
+              color: #171717;
+              isolation: isolate;
+            }
+
+            .ordering-section::before,
+            .ordering-section::after {
+              content: "";
+              position: absolute;
+              z-index: -1;
+              border-radius: 50%;
+              pointer-events: none;
+            }
+
+            .ordering-section::before {
+              width: 440px;
+              height: 440px;
+              top: -260px;
+              right: -110px;
+              background: rgba(255, 75, 36, .08);
+            }
+
+            .ordering-section::after {
+              width: 360px;
+              height: 360px;
+              bottom: -250px;
+              left: -140px;
+              background: rgba(255, 75, 36, .06);
+            }
+
+            .ordering-section .ordering-shell {
+              position: relative;
+              z-index: 1;
+            }
+
+            .ordering-section .ordering-intro {
+              display: grid;
+              grid-template-columns: minmax(0, 1.1fr) minmax(240px, .65fr);
+              align-items: end;
+              gap: 40px;
+              margin-bottom: 62px;
+            }
+
+            .ordering-section .ordering-kicker {
+              display: inline-flex;
+              align-items: center;
+              gap: 9px;
+              margin-bottom: 16px;
+              color: #f04b2b;
+              font-size: 11px;
+              font-weight: 800;
+              letter-spacing: .16em;
+              text-transform: uppercase;
+            }
+
+            .ordering-section .ordering-kicker::before {
+              content: "";
+              width: 25px;
+              height: 2px;
+              background: currentColor;
+            }
+
+            .ordering-section .ordering-intro h2 {
+              max-width: 650px;
+              margin: 0;
+              color: #171717;
+              font-size: clamp(34px, 5vw, 58px);
+              font-weight: 750;
+              letter-spacing: -.055em;
+              line-height: 1.03;
+            }
+
+            .ordering-section .ordering-intro h2 em {
+              color: #f04b2b;
+              font-style: normal;
+            }
+
+            .ordering-section .ordering-intro-copy {
+              max-width: 330px;
+              margin: 0 0 5px;
+              color: #77716e;
+              font-size: 14px;
+              line-height: 1.85;
+            }
+
+            .ordering-section .ordering-track {
+              position: relative;
+              display: grid;
+              grid-template-columns: repeat(4, minmax(0, 1fr));
+              gap: 16px;
+            }
+
+            .ordering-section .ordering-track::before {
+              content: "";
+              position: absolute;
+              top: 31px;
+              left: 7%;
+              right: 7%;
+              height: 2px;
+              background: linear-gradient(90deg, #ff4b24 0%, #ff9b7f 100%);
+              opacity: .45;
+            }
+
+            .ordering-section .ordering-step {
+              position: relative;
+              min-width: 0;
+              padding: 0 0 26px;
+            }
+
+            .ordering-section .ordering-step-head {
+              position: relative;
+              z-index: 1;
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              width: 64px;
+              height: 64px;
+              margin-bottom: 25px;
+              padding: 0 10px;
+              border: 1px solid rgba(240, 75, 43, .22);
+              border-radius: 19px;
+              background: #fff;
+              box-shadow: 0 8px 22px rgba(66, 35, 24, .08);
+              color: #f04b2b;
+            }
+
+            .ordering-section .ordering-step-number {
+              font-size: 19px;
+              font-weight: 800;
+              letter-spacing: -.04em;
+            }
+
+            .ordering-section .ordering-step-symbol {
+              position: absolute;
+              right: -5px;
+              bottom: -5px;
+              display: grid;
+              width: 22px;
+              height: 22px;
+              place-items: center;
+              border: 3px solid #fff7f3;
+              border-radius: 50%;
+              background: #f04b2b;
+              color: #fff;
+              font-size: 11px;
+              font-weight: 800;
+            }
+
+            .ordering-section .ordering-step-card {
+              height: calc(100% - 89px);
+              min-height: 205px;
+              padding: 23px 21px 22px;
+              border: 1px solid #f0e4df;
+              border-radius: 15px;
+              background: rgba(255,255,255,.88);
+              box-shadow: 0 12px 30px rgba(66, 35, 24, .045);
+              transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+            }
+
+            .ordering-section .ordering-step:hover .ordering-step-card {
+              transform: translateY(-5px);
+              border-color: rgba(240, 75, 43, .35);
+              box-shadow: 0 18px 35px rgba(66, 35, 24, .09);
+            }
+
+            .ordering-section .ordering-step-card small {
+              display: block;
+              margin-bottom: 10px;
+              color: #f04b2b;
+              font-size: 10px;
+              font-weight: 800;
+              letter-spacing: .12em;
+              text-transform: uppercase;
+            }
+
+            .ordering-section .ordering-step-card h3 {
+              margin: 0 0 11px;
+              color: #191716;
+              font-size: 18px;
+              font-weight: 750;
+              letter-spacing: -.025em;
+            }
+
+            .ordering-section .ordering-step-card p {
+              margin: 0;
+              color: #77716e;
+              font-size: 12px;
+              line-height: 1.8;
+            }
+
+            .ordering-section .ordering-cta {
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              gap: 24px;
+              margin-top: 38px;
+              padding: 25px 29px;
+              border-radius: 15px;
+              background: #171717;
+              color: #fff;
+            }
+
+            .ordering-section .ordering-cta-copy strong {
+              display: block;
+              margin-bottom: 5px;
+              color: #fff;
+              font-size: 18px;
+              font-weight: 700;
+            }
+
+            .ordering-section .ordering-cta-copy span {
+              color: rgba(255,255,255,.65);
+              font-size: 12px;
+              line-height: 1.6;
+            }
+
+            .ordering-section .ordering-cta .btn {
+              flex: 0 0 auto;
+            }
+
+            @media (max-width: 900px) {
+              .ordering-section .ordering-intro {
+                grid-template-columns: 1fr;
+                gap: 18px;
+                margin-bottom: 45px;
+              }
+
+              .ordering-section .ordering-intro-copy {
+                max-width: 520px;
+              }
+
+              .ordering-section .ordering-track {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 26px 16px;
+              }
+
+              .ordering-section .ordering-track::before {
+                display: none;
+              }
+
+              .ordering-section .ordering-step {
+                display: grid;
+                grid-template-columns: 64px minmax(0, 1fr);
+                align-items: start;
+                gap: 15px;
+              }
+
+              .ordering-section .ordering-step-head {
+                margin: 0;
+              }
+
+              .ordering-section .ordering-step-card {
+                min-height: 190px;
+                height: auto;
+                padding: 20px 18px;
+              }
+            }
+
+            @media (max-width: 600px) {
+              .ordering-section {
+                padding: 72px 0;
+              }
+
+              .ordering-section .ordering-intro {
+                margin-bottom: 34px;
+              }
+
+              .ordering-section .ordering-intro h2 {
+                font-size: clamp(34px, 10vw, 46px);
+              }
+
+              .ordering-section .ordering-track {
+                grid-template-columns: 1fr;
+                gap: 13px;
+              }
+
+              .ordering-section .ordering-step {
+                grid-template-columns: 54px minmax(0, 1fr);
+                gap: 12px;
+              }
+
+              .ordering-section .ordering-step-head {
+                width: 54px;
+                height: 54px;
+                border-radius: 16px;
+              }
+
+              .ordering-section .ordering-step-card {
+                min-height: 0;
+                padding: 18px;
+              }
+
+              .ordering-section .ordering-cta {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 23px 20px;
+              }
+
+              .ordering-section .ordering-cta .btn {
+                width: 100%;
+                justify-content: center;
+              }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+              .ordering-section .ordering-step-card {
+                transition: none;
+              }
+            }
+          `}),(0,x.jsxs)(`div`,{className:`shell ordering-shell`,children:[(0,x.jsxs)(`div`,{className:`ordering-intro`,children:[(0,x.jsxs)(`div`,{children:[(0,x.jsx)(`span`,{className:`ordering-kicker`,children:`A simple process`}),(0,x.jsxs)(`h2`,{children:[`Four steps. `,(0,x.jsx)(`em`,{children:`One easy`}),` way to order.`]})]}),(0,x.jsx)(`p`,{className:`ordering-intro-copy`,children:`From getting your dealer access to receiving your stock, we keep wholesale ordering straightforward at every step.`})]}),(0,x.jsxs)(`div`,{className:`ordering-track`,children:[(0,x.jsxs)(`article`,{className:`ordering-step`,children:[(0,x.jsxs)(`div`,{className:`ordering-step-head`,children:[(0,x.jsx)(`span`,{className:`ordering-step-number`,children:`01`}),(0,x.jsx)(`span`,{className:`ordering-step-symbol`,children:`↗`})]}),(0,x.jsxs)(`div`,{className:`ordering-step-card`,children:[(0,x.jsx)(`small`,{children:`Get started`}),(0,x.jsx)(`h3`,{children:`Get your Dealer ID`}),(0,x.jsx)(`p`,{children:`Message us on WhatsApp. Once approved, receive your personal Dealer ID and password, plus an invite to our private dealer WhatsApp community.`})]})]}),(0,x.jsxs)(`article`,{className:`ordering-step`,children:[(0,x.jsxs)(`div`,{className:`ordering-step-head`,children:[(0,x.jsx)(`span`,{className:`ordering-step-number`,children:`02`}),(0,x.jsx)(`span`,{className:`ordering-step-symbol`,children:`⌕`})]}),(0,x.jsxs)(`div`,{className:`ordering-step-card`,children:[(0,x.jsx)(`small`,{children:`Choose products`}),(0,x.jsx)(`h3`,{children:`Build your list`}),(0,x.jsx)(`p`,{children:`Log in, explore the displays and folders you need, and download your selection as an order PDF.`})]})]}),(0,x.jsxs)(`article`,{className:`ordering-step`,children:[(0,x.jsxs)(`div`,{className:`ordering-step-head`,children:[(0,x.jsx)(`span`,{className:`ordering-step-number`,children:`03`}),(0,x.jsx)(`span`,{className:`ordering-step-symbol`,children:`✓`})]}),(0,x.jsxs)(`div`,{className:`ordering-step-card`,children:[(0,x.jsx)(`small`,{children:`Place your order`}),(0,x.jsx)(`h3`,{children:`Confirm availability`}),(0,x.jsx)(`p`,{children:`Share your order with us one day in advance. We review it and confirm quantities based on stock availability.`})]})]}),(0,x.jsxs)(`article`,{className:`ordering-step`,children:[(0,x.jsxs)(`div`,{className:`ordering-step-head`,children:[(0,x.jsx)(`span`,{className:`ordering-step-number`,children:`04`}),(0,x.jsx)(`span`,{className:`ordering-step-symbol`,children:`⌖`})]}),(0,x.jsxs)(`div`,{className:`ordering-step-card`,children:[(0,x.jsx)(`small`,{children:`Receive your stock`}),(0,x.jsx)(`h3`,{children:`Collect or get dispatch`}),(0,x.jsx)(`p`,{children:`Pick up from our Karol Bagh store, or have your order dispatched to your location anywhere across India.`})]})]})]}),(0,x.jsxs)(`div`,{className:`ordering-cta`,children:[(0,x.jsxs)(`div`,{className:`ordering-cta-copy`,children:[(0,x.jsx)(`strong`,{children:`Ready to become a DYABROS dealer?`}),(0,x.jsx)(`span`,{children:`Get in touch with our team and start your dealer registration.`})]}),(0,x.jsx)(k,{onClick:()=>ne(`Hi DYABROS, I would like to become a dealer.`),icon:`arrow`,children:`Become a Dealer`})]})]})]})]}),(0,x.jsxs)(`section`,{className:`reach-section section`,children:[(0,x.jsx)(`div`,{className:`customer-ticker`,children:(0,x.jsx)(`div`,{children:[...re.customers,...re.customers].map((e,t)=>(0,x.jsxs)(`span`,{children:[(0,x.jsx)(O,{name:`check`,size:14}),` `,e]},`${e}-${t}`))})}),(0,x.jsxs)(`div`,{className:`shell reach-layout`,children:[(0,x.jsxs)(`div`,{children:[(0,x.jsx)(`span`,{className:`eyebrow`,children:`Our growing network`}),(0,x.jsx)(`h2`,{children:`Supplying mobile businesses across India`}),(0,x.jsx)(`p`,{children:`From our base in Karol Bagh to repair counters and distributors nationwide, DYABROS keeps trade moving.`}),(0,x.jsx)(le,{})]}),(0,x.jsx)(`div`,{className:`metric-grid`,children:re.metrics.map(([e,t])=>(0,x.jsxs)(`article`,{children:[(0,x.jsx)(`strong`,{children:e}),(0,x.jsx)(`span`,{children:t})]},t))})]})]}),(0,x.jsxs)(`section`,{className:`testimonials-section section`,id:`testimonials`,children:[(0,x.jsx)(`style`,{children:`
           .testimonials-section { background: #f8f8fc; }
           .testimonials-section .testimonial-grid {
             display: grid;
