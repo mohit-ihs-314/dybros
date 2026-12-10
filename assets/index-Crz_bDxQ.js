@@ -1035,7 +1035,7 @@ Error generating stack: `+e.message+`
         .dyabros-admin-v2 .admin-workspace { display: grid; grid-template-columns: 230px minmax(0,1fr); gap: 0; min-height: 690px; overflow: visible; border: 1px solid #dedee3; border-radius: 12px; background: #f1f1f3; box-shadow: 0 5px 20px rgba(20,20,30,.04); }
         .dyabros-admin-v2 .admin-sidebar { position:sticky; top:16px; align-self:start; display:flex; flex-direction:column; height:calc(100vh - 32px); max-height:calc(100vh - 32px); overflow-y:auto; overscroll-behavior:contain; padding: 22px 13px; background:#191a1f; color:#fff; border-radius:11px 0 0 11px; }
         .dyabros-admin-v2 .admin-sidebar-heading { display:flex; flex-direction:column; align-items:flex-start; gap:12px; padding:2px 10px 22px; margin-bottom:12px; border-bottom:1px solid rgba(255,255,255,.12); }
-        .dyabros-admin-v2 .admin-sidebar-logo { display:flex; align-items:center; justify-content:center; width:100%; max-width:178px; min-height:76px; padding:9px 12px; overflow:hidden; border-radius:9px; background:#000; }
+        .dyabros-admin-v2 .admin-sidebar-logo { display:flex; align-items:center; justify-content:center; width:100%; max-width:178px; min-height:76px; padding:9px 12px; overflow:hidden; border-radius:9px; background:#191a1f; }
         .dyabros-admin-v2 .admin-sidebar-logo img { display:block; width:100%; max-width:154px; height:auto; max-height:64px; object-fit:contain; }
         .dyabros-admin-v2 .admin-sidebar-heading span { display:block; color:#aeb0b8; font-size:10px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
         .dyabros-admin-v2 .admin-sidebar-nav { display:flex; flex-direction:column; gap:7px; }
